@@ -9,14 +9,16 @@ Muis	USB aansluiting
 Toetsenbord	USB aansluiting
  
 
+
+
 software
 Software	Opmerkingen
-Besturingssysteem	Windows 10
-IDE	PHPStorm
-Online tools	Draw.io, Figma.com
-Ondersteunende frameworks en servers	Symfony 4
-Database	MySQL
-Browsers	Chrome, Edge, Firefox, Opera. Dit is voor tijdens het testen
-Webserver	Xampp
+Besturingssysteem	- Windows 10
+IDE	- PHPStorm
+Online tools	- Draw.io, Figma.com
+Ondersteunende frameworks en servers	- Symfony 4
+Database	- MySQL
+Browsers	- Chrome, Edge, Firefox, Opera. Dit is voor tijdens het testen
+Webserver	- Xampp
 
 
