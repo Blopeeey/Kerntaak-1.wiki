@@ -1,11 +1,14 @@
 ### Inleiding
 Mijn naam is Bas Weidmann en ik werk als junior applicatieontwikkelaar bij NewApps. Ons bedrijf richt zich op het ontwikkelen van diverse websites. Wij zijn als klein bedrijf begonnen maar zijn in de 30 jaar sinds oprichting uitgegroeid tot een groot bedrijf. Binnen het bedrijf worden de opdrachten binnengehaald door de accountmanagers. De binnengehaalde opdrachten worden uiteindelijk gerealiseerd door projectteams. Deze teams bestaan uit projectleiders en applicatieontwikkelaars.
 
-Ik ben aangeroepen om met dit project te helpen sinds mijn kwaliteiten goed aansluiten bij de inhoud van de opdracht. Binnen dit project ben ik verantwoordelijk voor het documenteren. In dit bestand zal duidelijk gemaakt worden hoe de bedrijven in kwestie eruit zien en wat er verwacht wordt van de verschillende onderdelen van de website. 
+Ik ben aangeroepen om met dit project te helpen sinds mijn kwaliteiten goed aansluiten bij de inhoud van de opdracht. Binnen dit project ben ik verantwoordelijk voor het documenteren. In dit bestand zal duidelijk gemaakt worden hoe de bedrijven in kwestie eruit zien en wat er verwacht wordt van de verschillende onderdelen van de website. Dit wordt allemaal gedaan via de waterfall methode. Dit houdt in dat de bestanden eerst nagekeken worden voordat er wordt gewerkt aan het volgende bestand.
 
-Het project is aangenomen omdat de accountmanagers hier veel potentie in zagen.
+Het project is aangenomen omdat de accountmanagers hier veel potentie in zagen. Sinds het restaurant een van de grootste is in de buisiness zal dit voor meer publiciteit leveren. Hieruit kunnen weer nieuwe potentiële klanten ontstaan. 
 
 ### Bedrijf
+De website wordt gemaakt voor het restaurant Excellent Taste. 
+
+Organogram----
 
 ### Probleemstelling
 
