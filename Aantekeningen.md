@@ -1,4 +1,4 @@
-Info behoefte:
+## Info behoefte:
 
 Inleiding: Idee krijgen over wie jij bent. Waar werk je. Ben je zzper?. Zo ja hoe ziet het bedrijf eruit. Waarom opdracht geaccepteerd. Afspraken met werkgever. Wat zijn de doelen en taken van jou. Korte samenvatting wat het verslag inhoud. 
 
@@ -32,7 +32,7 @@ Ontwikkelmethodiek:
 
 
 
-Project planning:
+## Project planning:
 
 Inleiding: Organigram kopiëren van info behoefte.  Indruk geven wat voor verslag het precies is. Korte samenvatting wat de lezer kan verwachten bij het lezen van dit verslag.
 
@@ -65,7 +65,7 @@ Projectgrenzen: Uitbreiding Moscow analyse. Eerst beschrijven wat je gaat doen. 
 
 
 
-Functioneel ontwerp: 
+## Functioneel ontwerp: 
 
 Inleiding: wat moet ik als lezer verwachten in je verslag. Welke onderdelen ga jij behandelen. Wat vindt jij de meest belangrijke alinea. 
 
@@ -95,14 +95,14 @@ Uitvoerontwerp: Wat wordt gegenereerd door de applicatie. Bijvoorbeeld automatis
 
 
 
-Technisch ontwerp:
+## Technisch ontwerp:
 
 Technische specificaties: Het systeem visualiseren. Conform UML. Een van de volgende diagrammen: Use case. Activity diagram. Class diagram. Een van de 3 kiezen. Geadviseerd use case. 
 
 Relationeel datamodel: 	
 
 
-Ontwikkelomgeving:
+## Ontwikkelomgeving:
 Alles wat je neer zet moet je ook echt hebben. Bij inleveren van dit document worden alle software nagekeken. Waarom gebruik je software. 
 
 Te gebruiken hardware:
