@@ -8,6 +8,7 @@ Laptop	-	Beeldscherm: 15,6 inch (1920 x 1080)
 Muis	USB aansluiting
 Toetsenbord	USB aansluiting
  
+
 software
 Software	Opmerkingen
 Besturingssysteem	Windows 10
