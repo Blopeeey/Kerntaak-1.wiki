@@ -8,7 +8,7 @@ Het project is aangenomen omdat de accountmanagers hier veel potentie in zagen. 
 ### Bedrijf
 
 ### Probleemstelling
-
+Op het moment wordt het reserveren van een tafel via papier gedaan. Hier is gemerkt dat veel fouten ontstaan. Hier wilt hij graag dat een geautomatiseerd systeem voor in de plaats komt. Bestellen wordt al geregeld via een geautomatiseerd systeem. Dit systeem is alleen verouderd en moet dus opnieuw gemaakt worden. 
 ### Doelgroep
 
 ### Vormgeving
@@ -20,4 +20,3 @@ Het project is aangenomen omdat de accountmanagers hier veel potentie in zagen. 
 |------|------|------|------|
 |Bestellingen automatiseren||||
 |Reserveringen automatiseren||||
-|||||
