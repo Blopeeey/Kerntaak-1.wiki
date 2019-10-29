@@ -6,9 +6,6 @@ Ik ben aangeroepen om met dit project te helpen sinds mijn kwaliteiten goed aans
 Het project is aangenomen omdat de accountmanagers hier veel potentie in zagen. Sinds het restaurant een van de grootste is in de buisiness zal dit voor meer publiciteit leveren. Hieruit kunnen weer nieuwe potentiële klanten ontstaan. 
 
 ### Bedrijf
-De website wordt gemaakt voor het restaurant Excellent Taste. 
-
-Organogram----
 
 ### Probleemstelling
 
