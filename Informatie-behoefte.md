@@ -18,6 +18,9 @@ Op het moment wordt het reserveren van een tafel via papier gedaan. Hier is geme
 |Chris Tjertsen|ctjersen@newapps.com|063421843|Accountmanager|
 |Sven Kramer|skramer@newapps.com|063421533|Accountmanager|
 |Lidl Verhoeven|verhoeven@extaste.com|0634212112|Eigenaar Excellent Taste/Opdrachtgever|
+|Ian Kok|ikok@extaste.com|065457474|Leidinggevende chef|
+|Nelson Freeman|nfreeman@extaste.com|06123421|Leidinggevende ober|
+|-|-|-|Klant|
 
 
 ### Vormgeving
