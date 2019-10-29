@@ -16,3 +16,8 @@ Het project is aangenomen omdat de accountmanagers hier veel potentie in zagen. 
 ### Informatie
 
 ### Overig
+|Must have|Could have|Should have|Won't have|
+|------|------|------|------|
+|Bestellingen automatiseren||||
+|Reserveringen automatiseren||||
+|||||
